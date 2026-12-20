@@ -1,0 +1,11 @@
+TUGAS 13
+Nama: Ibnu Andriansyah
+Kelas: 1IKRA
+Prodi: Ilmu Komputer
+
+SPESIFIKASI KOMPUTER
+
+CPU:
+Jumlah thread/CPU tersedia (nproc):
+RAM:
+Versi Docker:
