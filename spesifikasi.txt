@@ -1,11 +1,26 @@
+cat > spesifikasi.txt <<'EOF'
 TUGAS 13
+CONTAINER, BATAS SUMBER DAYA, DAN LLM LOKAL
+
 Nama: Ibnu Andriansyah
 Kelas: 1IKRA
-Prodi: Ilmu Komputer
+Program Studi: Ilmu Komputer
 
 SPESIFIKASI KOMPUTER
 
-CPU:
-Jumlah thread/CPU tersedia (nproc):
-RAM:
-Versi Docker:
+Prosesor: AMD Ryzen 5 7430U with Radeon Graphics
+Arsitektur: x86_64
+Jumlah Core Fisik: 6 Core
+Jumlah Thread: 12 Thread
+Jumlah CPU Tersedia (nproc): 12
+RAM Terdeteksi Ubuntu/WSL: 7.5 GiB
+Swap: 2.0 GiB
+Versi Docker: Docker version 29.10.1
+Build Docker: c48360f
+
+Lingkungan Praktikum:
+Sistem Operasi: Ubuntu WSL2
+Container: Docker
+LLM Lokal: Ollama
+Model AI: Qwen 2.5 0.5B
+EOF
